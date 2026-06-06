@@ -78,6 +78,15 @@ sinapi-mao-de-obra-analysis/
 
 ---
 
+### Regressão Linear — IDH e PIB vs Custo de MO
+![Regressao](regressao_linear.png)
+
+| Métrica | Valor |
+|---|---|
+| R² | 0.7784 |
+| MAE | R$ 0,67/h |
+| Insight | A cada 0.1 de IDH, custo sobe R$ 2,70/h |
+
 ## 🚀 Como Executar
 
 ```bash
